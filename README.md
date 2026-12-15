@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm Annisa
 
-<!--
-**Annisa8/Annisa8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Automation Engineer** building reliable AI systems that move from prototype to production.
 
-Here are some ideas to get you started:
+I design and ship intelligent workflows, data pipelines, and model-backed applications. My work combines machine learning, automation, cloud infrastructure, and solid software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <a href="https://github.com/Annisa8"><img src="https://img.shields.io/badge/GitHub-Annisa8-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/Annisa8?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Projects-8b5cf6?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects"></a>
+</p>
+
+---
+
+## What I build
+
+- **AI & automation systems** — agents, workflow orchestration, LLM integrations, and repeatable business automation
+- **ML applications** — training, evaluation, inference APIs, and model deployment
+- **Data foundations** — SQL pipelines, structured datasets, search, and retrieval systems
+- **Production infrastructure** — containerized services, Kubernetes workloads, CI/CD, and Linux operations
+
+## Tech stack
+
+**AI & Data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=111827)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Engineering & Platforms**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+## Currently exploring
+
+- Retrieval-augmented generation and vector search
+- AI agents and tool-using workflows
+- LLM evaluation, observability, and guardrails
+- Reproducible ML and MLOps pipelines
+- Cloud-native deployment and platform automation
+
+## GitHub
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Annisa8&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats">
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Annisa8&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
+
+---
+
+<p align="center">
+  <em>Turning intelligent ideas into systems that run.</em>
+</p>
