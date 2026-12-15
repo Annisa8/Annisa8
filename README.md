@@ -1,8 +1,8 @@
 # Hi, I'm Annisa
 
-**AI Automation Engineer** building reliable AI systems that move from prototype to production.
+**Applied AI Engineer | Open to internships**
 
-I design and ship intelligent workflows, data pipelines, and model-backed applications. My work combines machine learning, automation, cloud infrastructure, and solid software engineering.
+I build practical, production-minded AI systems: agents, retrieval-augmented generation (RAG), APIs, and workflow orchestration. I focus on turning models into useful applications with reliable deployments, clear interfaces, and maintainable engineering.
 
 <p>
   <a href="https://github.com/Annisa8"><img src="https://img.shields.io/badge/GitHub-Annisa8-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
@@ -15,10 +15,11 @@ I design and ship intelligent workflows, data pipelines, and model-backed applic
 
 ## What I build
 
-- **AI & automation systems** — agents, workflow orchestration, LLM integrations, and repeatable business automation
-- **ML applications** — training, evaluation, inference APIs, and model deployment
-- **Data foundations** — SQL pipelines, structured datasets, search, and retrieval systems
-- **Production infrastructure** — containerized services, Kubernetes workloads, CI/CD, and Linux operations
+- **AI agents & tool-using workflows** — connecting models to tools and dependable, repeatable processes
+- **Retrieval-augmented generation (RAG) & search** — retrieval pipelines that ground AI responses in useful information
+- **AI applications & APIs** — model-backed services with practical interfaces and production-minded design
+- **Data pipelines** — preparing and moving structured data to support AI applications
+- **Production infrastructure** — Docker, Linux, Git, CI/CD, and Kubernetes for reliable deployments
 
 ## Tech stack
 
@@ -47,11 +48,10 @@ I design and ship intelligent workflows, data pipelines, and model-backed applic
 
 ## Currently exploring
 
-- Retrieval-augmented generation and vector search
-- AI agents and tool-using workflows
 - LLM evaluation, observability, and guardrails
+- Scalable cloud and AI systems
 - Reproducible ML and MLOps pipelines
-- Cloud-native deployment and platform automation
+- Reliable deployment patterns for AI services
 
 ## GitHub
 
