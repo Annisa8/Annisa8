@@ -1,4 +1,4 @@
-# Hi, I'm Annisa
+# Hi, I'm Mary (Annisa)
 
 **Applied AI Engineer | Open to internships**
 
